@@ -1,0 +1,100 @@
+OCR (Optical Character Recognition):- 
+-It refers to a technology that converts images of text (such as scanned documents, photos of pages, or PDFs) into editable and searchable digital text.
+-OCR (Optical Character Recognition) works by analyzing an image and identifying patterns that correspond to text characters, then converting those patterns into machine-readable text.
+
+-1. Image Acquisition
+
+The process starts with an image containing text:
+
+Scanned paper documents
+
+Photos taken by a camera
+
+Image-based PDFs
+
+The image quality (resolution, lighting, contrast) strongly affects OCR accuracy.
+
+2. Pre-processing
+
+The image is cleaned and prepared to make text easier to recognize:
+
+Grayscale conversion – removes color distractions
+
+Noise reduction – removes specks or smudges
+
+Binarization – converts image to black and white
+
+Deskewing – straightens tilted text
+
+Normalization – standardizes text size and thickness
+
+This step improves recognition accuracy.
+
+3. Text Detection (Segmentation)
+
+The system identifies where text exists in the image:
+
+Separates text from background
+
+Detects text blocks, lines, words, and characters
+
+Handles layouts like columns, tables, or paragraphs
+
+Traditional OCR used rule-based segmentation; modern OCR often uses deep learning models.
+
+4. Character Recognition
+
+This is the core OCR step. Two main approaches are used:
+
+a) Traditional (Pattern Matching)
+
+Compares characters against stored templates
+
+Works well for fixed fonts
+
+Struggles with handwriting and unusual fonts
+
+b) Modern (AI / Machine Learning)
+
+Uses neural networks (CNNs, RNNs, Transformers)
+
+Recognizes characters based on learned visual patterns
+
+Handles handwriting, multiple fonts, and languages better
+
+5. Post-processing
+
+The recognized text is refined:
+
+Spell checking and dictionary matching
+
+Language models correct errors based on context
+
+Formatting reconstruction (paragraphs, tables)
+
+Example:
+H0use → corrected to → House
+
+6. Output
+
+The final result is produced as:
+
+Editable text (TXT, DOCX)
+
+Searchable PDF
+
+Structured data (JSON, XML)
+
+Why modern OCR is better
+
+Uses deep learning instead of simple templates
+
+Understands context, not just shapes
+
+Works across many languages and scripts
+
+Can recognize handwriting and distorted text
+
+In short:
+
+OCR = Image → Clean → Detect text → Recognize characters → Correct → Output text
